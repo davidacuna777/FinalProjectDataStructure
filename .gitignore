@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+x64/
+Debug/
+Release/
+
+# Qt generated
+**/qt/
+ui_*.h
+moc_*.cpp
+
+# Compiled files
+*.obj
+*.exe
+*.dll
+*.lib
