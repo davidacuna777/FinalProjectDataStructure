@@ -1,0 +1,5 @@
+102340567,Juan Perez,25,500.5
+205670891,Maria Rodriguez,30,750.25
+308901234,Carlos Sanchez,22,300
+401234567,Ana Lopez,28,450.75
+504567890,Luis Martinez,35,1000

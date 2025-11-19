@@ -1,0 +1,124 @@
+# Transportation System Project - La Mancha
+
+## Project Structure
+
+### Core Data Structures
+
+1. **User.h / User.cpp**
+   - Represents a system user with ID, name, age, and card balance
+   - Includes comparison operators for BST operations
+
+2. **BinarySearchTree.h / BinarySearchTree.cpp**
+   - Binary Search Tree implementation for user management
+   - Supports insert, search, delete operations
+   - Provides in-order, pre-order, post-order traversals
+   - Can sort users alphabetically by name
+
+3. **Station.h / Station.cpp**
+   - Represents a transport station with ID, name, and coordinates
+
+4. **Graph.h / Graph.cpp**
+   - Weighted graph implementation using adjacency matrix
+   - Implements shortest path algorithms: Dijkstra, Floyd-Warshall
+   - Implements graph traversals: BFS, DFS
+   - Implements minimum spanning tree algorithms: Kruskal, Prim
+
+### File Management
+
+5. **FileManager.h / FileManager.cpp**
+   - Handles reading/writing data to text files
+   - usuarios.txt: stores user information
+   - rutas.txt: stores station and route information
+   - reportes.txt: stores generated reports
+
+### Visualization
+
+6. **GraphVisualizer.h / GraphVisualizer.cpp**
+   - Qt Widget for graph visualization
+   - Displays stations as nodes in circular layout
+   - Shows edges with weights
+   - Highlights shortest paths and MST results
+
+### Main Application
+
+7. **project_DavidAO_datastructure.h / .cpp / .ui**
+   - Main Qt window with tabbed interface
+   - Four tabs: Users, Transport Network, Algorithms, Files
+   - Connects UI elements to functionality
+
+## Features
+
+### User Management
+- Add new users
+- Search for users by ID
+- Delete users
+- View tree traversals (in-order, pre-order, post-order)
+- Sort users alphabetically by name
+
+### Transport Network
+- Add stations with coordinates
+- Create routes between stations with weights
+- View all stations in table format
+
+### Algorithm Execution
+- Find shortest path between two stations (Dijkstra)
+- Calculate all-pairs shortest paths (Floyd-Warshall)
+- Breadth-First Search (BFS)
+- Depth-First Search (DFS)
+- Minimum Spanning Tree (Kruskal)
+- Minimum Spanning Tree (Prim)
+- Visual representation of results
+
+### File Operations
+- Auto-load data on startup
+- Auto-save data on exit
+- Manual load/save options
+- Generate comprehensive reports
+
+## Data Files
+
+### usuarios.txt Format
+```
+ID,Name,Age,Balance
+1001,Juan Perez,25,500.50
+```
+
+### rutas.txt Format
+```
+STATIONS
+ID,Name,Latitude,Longitude
+1,Terminal Central,9.916750,-83.477550
+
+EDGES
+FromID,ToID,Weight
+1,2,2.5
+```
+
+## How to Use
+
+1. **Launch Application**: The system automatically loads existing data
+2. **Manage Users**: Use the Users tab to add, search, or delete users
+3. **Configure Network**: Use the Transport Network tab to add stations and routes
+4. **Run Algorithms**: Use the Algorithms tab to find paths or spanning trees
+5. **View Results**: The graph visualizer shows highlighted paths
+6. **Generate Reports**: Use the Files tab to export system data
+
+## Technical Requirements Met
+
+- C++14 standard
+- Qt framework for GUI
+- Binary Search Tree for user management
+- Weighted graph with multiple algorithms
+- File persistence
+- Clean code architecture with separation of concerns
+- English code, Spanish UI messages
+
+## Code Organization
+
+All code follows best practices:
+- Each class in separate .h and .cpp files
+- PascalCase for classes
+- camelCase for methods and variables
+- No code comments (self-documenting code)
+- Single Responsibility Principle
+- Low coupling, high cohesion

@@ -1,0 +1,5 @@
+========================================
+REPORTE DEL SISTEMA DE TRANSPORTE
+========================================
+
+Este archivo contendrá los reportes generados por el sistema.
